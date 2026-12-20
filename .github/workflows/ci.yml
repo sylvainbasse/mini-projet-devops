@@ -1,0 +1,32 @@
+
+name: CI - Verification de l'application
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verification:
+    name: Tester le code HTML
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Recuperer le code du projet
+        uses: actions/checkout@v4
+
+      - name: Verifier la presence du fichier HTML
+        run: test -f index.html
+
+      - name: Verifier la structure HTML
+        run: |
+          grep -qi '<!DOCTYPE html>' index.html
+          grep -qi '<html lang="fr">' index.html
+          grep -qi '<head>' index.html
+          grep -qi '<body>' index.html
+          grep -qi '</html>' index.html
+
+      - name: Verifier le bouton interactif
+        run: grep -q 'afficherMessage' index.html
+
+      - name: Afficher le resultat
+        run: echo "Tous les tests de notre application sont reussis !"
