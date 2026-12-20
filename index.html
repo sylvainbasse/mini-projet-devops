@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mini-Projet DevOps</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f9;
+            color: #263238;
+        }
+
+        header {
+            background-color: #172b4d;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 25px;
+            background-color: white;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #2563eb;
+        }
+
+        button {
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #172b4d;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #64748b;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Mini-Projet DevOps</h1>
+        <p>Développement, automatisation et déploiement</p>
+    </header>
+
+    <main>
+        <h2>Bienvenue sur notre application !</h2>
+
+        <p>
+            Cette application a été créée dans le cadre
+            d'un mini-projet pratique DevOps.
+        </p>
+
+        <h2>Nos objectifs</h2>
+
+        <ul>
+            <li>Développer une application web.</li>
+            <li>Gérer le code avec Git et GitHub.</li>
+            <li>Automatiser les tests avec GitHub Actions.</li>
+            <li>Conteneuriser l'application avec Docker.</li>
+            <li>Déployer automatiquement l'application.</li>
+        </ul>
+
+        <button onclick="afficherMessage()">
+            Découvrir notre projet
+        </button>
+
+        <p id="message"></p>
+    </main>
+
+    <footer>
+        <p>© 2026 - Groupe 11 | Projet DevOps</p>
+    </footer>
+
+    <script>
+        function afficherMessage() {
+            document.getElementById("message").textContent =
+                "Bienvenue ! Notre projet DevOps est en cours de réalisation.";
+        }
+    </script>
+
+</body>
+</html>
